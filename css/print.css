@@ -1,0 +1,19 @@
+@page{size:A4;margin:12mm}
+body{background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact;font-size:11pt}
+.wrap{width:100%}
+.topbar-end,.actions,.cal-nav,.skip{display:none!important}
+.hero{grid-template-columns:1.1fr 1fr;gap:24px;padding:24px 0}
+.hero h1{font-size:30pt}
+.hero-visual{min-height:340px}
+.hero-points{grid-template-columns:repeat(3,1fr)}
+.section{padding-top:32px}
+.section-head{break-inside:avoid;break-after:avoid;margin-bottom:16px}
+.triple{grid-template-columns:repeat(3,1fr)}
+.booking{grid-template-columns:2fr 3fr}
+.features,.two-up{grid-template-columns:1fr 1fr}
+.steps{grid-template-columns:repeat(4,1fr)}
+.card,.booking,.features li,.steps,.next{break-inside:avoid}
+.next{margin-top:32px;padding:24px}
+.footer{margin-top:24px}
+#features{break-before:page}
+.feature-group{break-inside:avoid}

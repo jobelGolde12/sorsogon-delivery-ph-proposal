@@ -1,0 +1,17 @@
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border:1px solid transparent;border-radius:var(--r-s);font-size:15px;font-weight:500;text-decoration:none;cursor:pointer;transition:background-color .15s var(--ease),transform .15s var(--ease)}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-press)}
+.btn-secondary{background:var(--card);border-color:var(--line);color:var(--text)}
+.btn-secondary:hover{background:var(--raised)}
+.btn-small{min-height:36px;padding:0 16px;font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r-l);padding:24px}
+
+/* Signature detail: round pickup, square drop-off, joined by a dashed route */
+.route-list{position:relative;display:grid;gap:16px}
+.route-list li{position:relative;padding-left:32px}
+.route-list li::before{content:"";position:absolute;left:2px;top:5px;width:12px;height:12px;border:2px solid var(--brand);border-radius:50%;background:var(--card)}
+.route-list li:last-child::before{border-radius:2px;border-color:var(--route);background:var(--route)}
+.route-list li:not(:last-child)::after{content:"";position:absolute;left:7px;top:21px;bottom:-19px;border-left:2px dashed var(--line)}
+.route-list span{display:block;font-size:13px;color:var(--muted)}
+.route-list strong{font-weight:500}

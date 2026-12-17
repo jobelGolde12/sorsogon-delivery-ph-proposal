@@ -1,0 +1,21 @@
+/* Design tokens: one warm-neutral green ramp, one brand green, one route orange */
+@font-face{font-family:"Instrument Sans";font-weight:400;font-display:swap;src:url("../assets/fonts/instrument-sans-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Instrument Sans";font-weight:500;font-display:swap;src:url("../assets/fonts/instrument-sans-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"Instrument Sans";font-weight:600;font-display:swap;src:url("../assets/fonts/instrument-sans-latin-600-normal.woff2") format("woff2")}
+
+:root{
+  --page:#f6f7f4;
+  --card:#fff;
+  --raised:#edf0ea;
+  --line:rgb(22 33 28 / .1);
+  --text:#16211c;
+  --text-2:#47544d;
+  --muted:#647069;
+  --brand:#174b3a;
+  --brand-press:#0f3a2c;
+  --route:#c9571f;
+  --r-s:8px;
+  --r-m:12px;
+  --r-l:16px;
+  --ease:cubic-bezier(.22,1,.36,1);
+}

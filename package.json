@@ -1,0 +1,12 @@
+{
+  "name": "sorsogon-delivery-ph-proposal",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "motion": "^15.0.3"
+  },
+  "devDependencies": {
+    "@fontsource/instrument-sans": "^5.3.1",
+    "lucide-static": "^1.93.0"
+  }
+}

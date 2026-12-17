@@ -1,0 +1,27 @@
+@media (max-width:900px){
+  .hero,.section-head,.booking,.feature-group{grid-template-columns:1fr}
+  .hero{gap:32px;padding:48px 0}
+  .section-head{gap:16px}
+  .section{padding-top:64px}
+  .steps{grid-template-columns:1fr 1fr;row-gap:32px}
+  .steps li:nth-child(2)::after{display:none}
+  .next{flex-direction:column;align-items:flex-start;margin-top:64px;padding:32px 24px}
+}
+@media (max-width:640px){
+  .wrap{width:calc(100% - 32px)}
+  .topbar-end span,.identity small{display:none}
+  .identity strong{font-size:15px}
+  .hero-points,.triple,.features,.two-up,.steps{grid-template-columns:1fr}
+  .hero-points{gap:16px}
+  .hero-visual{min-height:400px;padding:12px}
+  .card{padding:16px}
+  .slots{grid-template-columns:1fr 1fr}
+  .steps{row-gap:24px}
+  .steps li{padding:2px 0 0 44px}
+  .steps li::after{display:none}
+  .actions .btn{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+}

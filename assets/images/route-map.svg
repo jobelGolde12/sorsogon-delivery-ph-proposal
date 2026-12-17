@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 220">
+  <rect width="520" height="220" fill="#e6ebe2"/>
+  <g fill="none" stroke="#fbfcfa" stroke-width="8" stroke-linecap="round">
+    <path d="M-20 40 110 80 220 35 330 90 550 35M-20 120 110 145 220 115 350 165 540 120M-20 205 100 175 230 210 380 180 540 215M60-10 95 70 80 150 120 240M210-10 235 80 220 160 260 240M390-10 360 75 395 150 375 240"/>
+  </g>
+  <path d="M110 155C160 150 170 65 255 85S350 160 420 65" fill="none" stroke="#c9571f" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 8"/>
+  <circle cx="110" cy="155" r="8" fill="#fff" stroke="#174b3a" stroke-width="4"/>
+  <rect x="412" y="57" width="16" height="16" rx="3" fill="#c9571f"/>
+  <g font-family="sans-serif" font-size="13" fill="#16211c" text-anchor="middle"><text x="110" y="185">Pickup</text><text x="420" y="45">Drop-off</text></g>
+</svg>

@@ -1,177 +1,190 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#f4f5f2" />
-  <meta name="description" content="A website proposal for Sorsogon Delivery PH — online booking, payments, delivery tracking and local service discovery." />
-  <title>Sorsogon Delivery PH — Website Proposal by Jobel V. Golde</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    :root{--paper:#f4f5f2;--white:#fff;--ink:#17231f;--muted:#68746e;--line:#dfe5df;--green:#174b3a;--green2:#22634c;--lime:#c8ed79;--pale:#eaf0e9;--orange:#e87542;--shadow:0 22px 65px rgba(25,48,37,.09);--radius:22px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif;-webkit-font-smoothing:antialiased;line-height:1.55}a{color:inherit;text-decoration:none}button{font:inherit}svg{display:block}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}.mono,.eyebrow,.section-index,.micro,.tag{font-family:'DM Mono',monospace}.topbar{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(23,35,31,.08)}.identity{display:flex;align-items:center;gap:12px}.mark{height:39px;width:39px;border-radius:12px;background:var(--green);display:grid;place-items:center;color:var(--lime)}.identity strong{display:block;font:800 14px Manrope,sans-serif;letter-spacing:-.04em}.identity small{display:block;color:var(--muted);font-size:10px;letter-spacing:.1em;text-transform:uppercase}.top-right{display:flex;align-items:center;gap:20px}.top-right span{font-size:11px;color:var(--muted)}.btn{border:0;border-radius:8px;padding:12px 17px;display:inline-flex;align-items:center;justify-content:center;gap:9px;font:700 12px Manrope,sans-serif;cursor:pointer;transition:transform .2s,background .2s,box-shadow .2s}.btn:hover{transform:translateY(-2px)}.btn-dark{background:var(--green);color:#fff;box-shadow:0 7px 18px #174b3a20}.btn-dark:hover{background:#103b2d}.btn-light{background:#fff;border:1px solid var(--line);color:var(--ink)}.btn-lime{background:var(--lime);color:#1c3427}.btn svg{width:15px;height:15px}
-    .hero{padding:62px 0 54px;display:grid;grid-template-columns:1.02fr .98fr;gap:44px;align-items:center}.eyebrow{font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--green2);display:flex;align-items:center;gap:10px}.eyebrow:before{content:'';width:24px;height:1px;background:var(--orange)}h1,h2,h3,p{margin-top:0}h1{font:800 clamp(43px,6vw,72px)/.99 Manrope,sans-serif;letter-spacing:-.075em;margin:23px 0 21px;max-width:630px}h1 em{font-style:normal;color:var(--green2)}.hero-copy{max-width:510px;color:#58665e;font-size:15px;line-height:1.85;margin-bottom:26px}.hero-actions{display:flex;flex-wrap:wrap;gap:10px}.hero-foot{display:flex;gap:23px;margin-top:37px;padding-top:19px;border-top:1px solid var(--line);font-size:10px;color:var(--muted)}.hero-foot b{display:block;font:700 11px Manrope,sans-serif;color:var(--ink);margin-bottom:3px}.hero-visual{position:relative;min-height:430px;border-radius:24px;background:#e7ede5;overflow:hidden;padding:24px;display:flex;align-items:center;justify-content:center}.hero-visual:before,.hero-visual:after{content:'';position:absolute;border:1px solid #b9c9b9;border-radius:50%;width:420px;height:420px;opacity:.55}.hero-visual:after{width:320px;height:320px}.map-art{position:absolute;inset:0;width:100%;height:100%;opacity:.85}.booking-float{position:relative;z-index:1;width:min(350px,100%);background:#fff;border:1px solid #e7ece7;border-radius:15px;padding:20px;box-shadow:0 20px 55px #1935251c;animation:float 6s ease-in-out infinite}.float-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}.float-top b{font:800 13px Manrope,sans-serif}.live{font:500 9px 'DM Mono';color:#26704f;background:#eaf5ed;padding:6px 8px;border-radius:5px}.mini-route{display:grid;grid-template-columns:18px 1fr;gap:10px}.route-dots{display:flex;flex-direction:column;align-items:center;padding:4px 0}.route-dots i{width:9px;height:9px;border:2px solid var(--green2);border-radius:50%;background:#fff}.route-dots span{height:37px;border-left:1px dashed #aab9ae}.route-copy small{display:block;font:9px 'DM Mono';color:#849087;text-transform:uppercase;letter-spacing:.06em}.route-copy b{font:700 11px Manrope;display:block;margin:2px 0 13px}.float-bottom{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #edf0ed;padding-top:14px;margin-top:3px}.float-bottom small{color:var(--muted);font-size:10px}.float-bottom b{font:800 12px Manrope;color:var(--green)}.stamp{position:absolute;right:22px;top:22px;background:var(--lime);color:#213b2c;padding:9px 12px;border-radius:7px;font:500 9px 'DM Mono';transform:rotate(4deg);z-index:2}.map-label{position:absolute;left:24px;bottom:22px;color:#5d7164;font:9px 'DM Mono';letter-spacing:.1em;text-transform:uppercase;z-index:1}@keyframes float{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-9px) rotate(0deg)}}
-    .section{padding:76px 0 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:25px}.section-index{color:var(--orange);font-size:10px;letter-spacing:.1em;margin-bottom:12px}.section h2{font:800 clamp(28px,4vw,43px)/1.08 Manrope,sans-serif;letter-spacing:-.06em;margin:0;color:var(--ink)}.section-lead{max-width:460px;margin:0;color:var(--muted);font-size:13px;line-height:1.8}.case-strip{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.case{padding:23px 25px 22px 0}.case+.case{padding-left:25px;border-left:1px solid var(--line)}.case .n{font:500 11px 'DM Mono';color:var(--orange);margin-bottom:12px}.case h3{font:700 14px Manrope;margin-bottom:6px}.case p{font-size:11px;color:var(--muted);margin:0;line-height:1.7}
-    .demo-layout{display:grid;grid-template-columns:.92fr 1.08fr;gap:18px;align-items:stretch}.demo-note{background:var(--green);border-radius:17px;padding:30px;color:#fff;display:flex;flex-direction:column;justify-content:space-between;min-height:100%}.demo-note .section-index{color:var(--lime)}.demo-note h3{font:800 27px/1.13 Manrope;letter-spacing:-.05em;margin:20px 0 12px}.demo-note p{font-size:12px;color:#d0ded4;line-height:1.8;margin:0}.demo-note .note-bottom{padding-top:24px;margin-top:28px;border-top:1px solid #ffffff2b;color:#c6d6cb;font:10px 'DM Mono';line-height:1.7}.calendar-card{background:#fff;border:1px solid var(--line);border-radius:17px;padding:24px;box-shadow:0 12px 35px #20382b08}.cal-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.cal-top h3{font:800 16px Manrope;margin:0}.cal-top small{display:block;font:9px 'DM Mono';color:var(--muted);margin-top:4px}.cal-nav{display:flex;gap:6px}.cal-nav button{height:31px;width:31px;border:1px solid var(--line);background:#fff;border-radius:7px;cursor:pointer;color:var(--green)}.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}.day-name{text-align:center;color:#8b968e;font:9px 'DM Mono';padding:7px 0}.day{aspect-ratio:1;border:1px solid transparent;background:transparent;border-radius:8px;cursor:pointer;color:#26352c;font-size:11px;position:relative;transition:.18s}.day:hover:not(:disabled){background:#edf4ed;border-color:#cddccf}.day:disabled{color:#c5ccc6;cursor:default}.day.selected{background:var(--green);color:#fff}.day.booked-day:after{content:'';position:absolute;width:4px;height:4px;background:var(--orange);border-radius:50%;bottom:5px;left:calc(50% - 2px)}.day.selected:after{background:var(--lime)}.calendar-bottom{border-top:1px solid #edf0ed;margin-top:17px;padding-top:16px}.slot-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}.slot-heading b{font:700 11px Manrope}.slot-heading span{font:9px 'DM Mono';color:var(--muted)}.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.slot{border:1px solid var(--line);background:#fff;border-radius:7px;padding:9px 5px;font:10px 'DM Mono';color:#415147;cursor:pointer;position:relative}.slot.available:hover{border-color:var(--green2);background:#f1f6f0}.slot.active{background:#eaf2e9;border-color:var(--green2);color:var(--green);font-weight:500}.slot.booked{background:#f4f4f1;color:#9a9f99;text-decoration:line-through;cursor:not-allowed}.slot.booked:after{content:'BOOKED';display:block;font-size:7px;text-decoration:none;color:#c26742;margin-top:3px;letter-spacing:.04em}.booking-state{margin-top:14px;background:#f3f6f1;border-radius:8px;padding:11px 12px;display:flex;justify-content:space-between;align-items:center;gap:10px}.booking-state small{display:block;font-size:9px;color:var(--muted)}.booking-state strong{font:700 11px Manrope;display:block;margin-top:2px}.booking-state .state-pill{font:9px 'DM Mono';color:#9b5b3b;background:#f9e9df;padding:6px 8px;border-radius:5px;white-space:nowrap}.cal-footnote{font-size:9px;color:#8a948d;margin:10px 0 0;line-height:1.6}
-    .feature-heading{margin-bottom:24px}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}.feature{padding:22px 22px 24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-height:175px;transition:background .2s}.feature:hover{background:#edf1eb}.feature-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:23px}.feature-no{font:10px 'DM Mono';color:#a2aaa3}.feature-icon{width:30px;height:30px;color:var(--green2)}.feature h3{font:700 13px Manrope;margin-bottom:7px}.feature p{font-size:10px;line-height:1.75;color:var(--muted);margin:0}.priority{display:inline-block;margin-top:10px;font:9px 'DM Mono';color:#a65c3b}
-    .journey-panel{background:#e8eee6;border-radius:18px;padding:30px;display:grid;grid-template-columns:.8fr 1.2fr;gap:32px}.journey-panel h3{font:800 27px/1.12 Manrope;letter-spacing:-.05em;margin:0 0 12px}.journey-panel>div>p{font-size:12px;color:var(--muted);line-height:1.8;margin:0}.steps{display:grid;grid-template-columns:1fr 1fr;gap:20px 24px}.step{display:grid;grid-template-columns:29px 1fr;gap:10px}.step-n{width:27px;height:27px;border-radius:7px;background:var(--green);color:var(--lime);display:grid;place-items:center;font:10px 'DM Mono'}.step b{display:block;font:700 11px Manrope;margin:3px 0 4px}.step p{font-size:10px;color:var(--muted);line-height:1.65;margin:0}
-    .map-payment{display:grid;grid-template-columns:1fr 1fr;gap:17px}.map-card,.pay-card{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#fff}.map-card{padding:21px}.map-card h3,.pay-card h3{font:800 15px Manrope;margin:0 0 6px}.map-card>p,.pay-card>p{font-size:10px;color:var(--muted);line-height:1.7;margin-bottom:16px}.map-visual{height:190px;background:#e9eee7;border-radius:10px;overflow:hidden;position:relative}.map-visual svg{height:100%;width:100%}.map-caption{display:flex;justify-content:space-between;gap:10px;margin-top:12px;font:9px 'DM Mono';color:var(--muted)}.pay-card{padding:21px}.payment-ui{border:1px solid #e8ece8;border-radius:10px;padding:14px}.pay-row{display:flex;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid #edf0ed;font-size:10px;color:#536159}.pay-row:last-of-type{border:0}.pay-row b{font:700 11px Manrope;color:var(--ink)}.pay-brands{display:flex;gap:7px;margin-top:12px;flex-wrap:wrap}.pay-brands span{font:9px 'DM Mono';padding:7px 9px;border:1px solid var(--line);border-radius:5px;color:#526258}.secure-note{font-size:9px;color:#839087;margin:12px 0 0;line-height:1.6}
-    .scope{display:grid;grid-template-columns:1fr 1fr;gap:18px}.scope-box{border:1px solid var(--line);border-radius:14px;padding:23px;background:#fff}.scope-box.alt{background:#edf0eb}.scope-box h3{font:800 14px Manrope;margin-bottom:14px}.scope-box ul{padding:0;margin:0;list-style:none;display:grid;gap:10px}.scope-box li{font-size:11px;color:#59665e;display:flex;gap:9px;line-height:1.55}.scope-box li:before{content:'+';font:500 13px 'DM Mono';color:var(--green2)}.scope-box.alt li:before{content:'→';color:#8b958d}.next-panel{margin:76px 0 0;background:var(--lime);border-radius:18px;padding:35px 38px;display:flex;align-items:center;justify-content:space-between;gap:28px}.next-panel h2{font:800 clamp(25px,3.5vw,36px)/1.08 Manrope;letter-spacing:-.06em;margin:0 0 9px;max-width:600px}.next-panel p{font-size:12px;color:#42543a;line-height:1.7;margin:0;max-width:590px}.next-panel .btn{background:var(--green);color:#fff;white-space:nowrap}.footer{padding:25px 0 34px;display:flex;justify-content:space-between;align-items:center;gap:25px;border-top:1px solid var(--line);margin-top:29px}.footer-left small{display:block;font:9px 'DM Mono';color:#8b958d;letter-spacing:.1em;text-transform:uppercase;margin-bottom:7px}.footer-left strong{font:800 14px Manrope;letter-spacing:-.03em}.footer-left p{font-size:10px;color:var(--muted);margin:4px 0 0}.footer-links{display:flex;gap:9px;flex-wrap:wrap}.footer-links a{font-size:10px;color:var(--green);border-bottom:1px solid #aab9ad;padding-bottom:3px}.fineprint{font-size:9px;color:#929b94;line-height:1.7;padding:0 0 28px}.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}.reveal.visible{opacity:1;transform:none}.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,15px);background:var(--green);color:#fff;padding:11px 16px;border-radius:8px;font-size:11px;opacity:0;pointer-events:none;transition:.25s;z-index:10;box-shadow:var(--shadow)}.toast.show{opacity:1;transform:translate(-50%,0)}
-    @media(max-width:850px){.hero{grid-template-columns:1fr;gap:28px;padding-top:48px}.hero-visual{min-height:370px}.demo-layout{grid-template-columns:1fr}.demo-note{min-height:230px}.journey-panel{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column}.section-lead{max-width:620px}}
-    @media(max-width:620px){.wrap{width:calc(100% - 30px)}.topbar{height:66px}.top-right span{display:none}.top-right .btn{padding:10px 12px;font-size:10px}.hero{padding:40px 0 35px}h1{font-size:47px}.hero-copy{font-size:13px}.hero-foot{gap:13px;flex-wrap:wrap}.hero-visual{min-height:335px;padding:15px}.booking-float{padding:17px}.stamp{right:12px;top:12px}.section{padding-top:57px}.case-strip{grid-template-columns:1fr}.case,.case+.case{padding:17px 0;border-left:0;border-bottom:1px solid var(--line)}.case:last-child{border-bottom:0}.calendar-card{padding:16px}.slots{grid-template-columns:repeat(3,1fr)}.feature-grid{grid-template-columns:1fr 1fr}.feature{padding:17px;min-height:165px}.journey-panel{padding:23px}.steps{gap:17px 13px}.map-payment{grid-template-columns:1fr}.scope{grid-template-columns:1fr}.next-panel{padding:27px 23px;align-items:flex-start;flex-direction:column}.footer{align-items:flex-start;flex-direction:column}.footer-links{gap:14px}}
-    @media(max-width:390px){.feature-grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.hero-actions .btn{width:100%}.hero-foot{display:grid;grid-template-columns:1fr 1fr}}
-    @media(prefers-reduced-motion:reduce){*,*::before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-    @media print{@page{size:A4;margin:12mm}body{background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}.wrap{width:100%}.topbar{height:55px}.top-right,.hero-actions,.cal-nav,.toast{display:none!important}.hero{padding:28px 0;gap:20px}.hero-visual{min-height:300px}.section{padding-top:35px}.reveal{opacity:1;transform:none}.feature,.calendar-card,.demo-note,.map-card,.pay-card,.scope-box,.journey-panel,.next-panel{break-inside:avoid}.next-panel{margin-top:35px}.footer{margin-top:18px}}
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f4">
+  <meta name="description" content="A website proposal for Sorsogon Delivery PH: online booking, payments, delivery tracking and local service discovery.">
+  <title>Sorsogon Delivery PH: Website proposal by Jobel V. Golde</title>
+  <link rel="icon" href="assets/icons/route.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+  <script src="assets/vendor/motion.js" defer></script>
+  <script src="js/calendar.js" defer></script>
+  <script src="js/motion.js" defer></script>
+  <script src="js/print.js" defer></script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <div class="wrap">
   <header class="topbar">
-    <a class="identity" href="#top" aria-label="Sorsogon Delivery PH proposal home">
-      <span class="mark"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true"><path d="M3 12h12m0 0-4-4m4 4-4 4M14 5h5a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    <a class="identity" href="#main">
+      <img src="assets/icons/route.svg" alt="" width="28" height="28">
       <span><strong>Sorsogon Delivery PH</strong><small>Website development proposal</small></span>
     </a>
-    <div class="top-right"><span>Prepared for the Sorsogon Delivery PH team</span><button class="btn btn-dark" id="printBtn" type="button">Save as PDF <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 17v3h14v-3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+    <div class="topbar-end"><span>Prepared for the Sorsogon Delivery PH team</span><button class="btn btn-secondary btn-small" type="button" data-print>Save as PDF</button></div>
   </header>
-  <main id="top">
+
+  <main id="main">
     <section class="hero">
-      <div class="hero-text">
-        <div class="eyebrow">A practical digital upgrade · Sorsogon</div>
-        <h1>From delivery inquiries to <em>confirmed bookings.</em></h1>
-        <p class="hero-copy">A dedicated website can give Sorsogon Delivery PH one clear place to present its services, accept delivery requests, coordinate pickup details and keep customers informed — without relying on chat messages alone.</p>
-        <div class="hero-actions"><a class="btn btn-dark" href="#booking">Explore the booking experience <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><button class="btn btn-light" id="printHero" type="button">Print proposal</button></div>
-        <div class="hero-foot"><div><b>Built around bookings</b>Not just an online brochure</div><div><b>Designed for mobile</b>Easy to use on the go</div><div><b>Made to grow</b>Expandable business tools</div></div>
+      <div>
+        <h1 data-enter>From delivery inquiries to confirmed bookings</h1>
+        <p class="hero-copy" data-enter>A website can give Sorsogon Delivery PH one clear place to present its services, accept delivery requests, coordinate pickup details and keep customers informed, without relying on chat messages alone.</p>
+        <div class="actions" data-enter><a class="btn btn-primary" href="#booking">Try the booking sample</a><button class="btn btn-secondary" type="button" data-print>Print proposal</button></div>
       </div>
-      <div class="hero-visual" aria-label="Illustrative delivery route and booking card">
-        <svg class="map-art" viewBox="0 0 600 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#c2d0c2" stroke-width="1.3"><path d="M-20 80 130 145 250 85 390 155 620 90M-30 175 115 215 260 175 420 230 630 180M-30 300 120 260 270 325 430 275 630 350M65 -20 120 110 95 230 160 490M210 -20 245 110 225 250 290 480M390 -20 365 120 410 250 370 480M520 -20 470 120 510 260 470 480"/><path d="M-10 390 110 350 190 385 285 350 390 395 520 360 630 410" stroke-dasharray="5 7"/></g><path d="M100 330 C150 300 165 225 245 220 S350 270 390 185 S465 110 510 135" fill="none" stroke="#e87542" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 8"><animate attributeName="stroke-dashoffset" from="0" to="-56" dur="4s" repeatCount="indefinite"/></path><g fill="#174b3a" stroke="#fff" stroke-width="5"><circle cx="100" cy="330" r="9"/><circle cx="510" cy="135" r="9"/></g><g fill="#174b3a" opacity=".13"><circle cx="100" cy="330" r="25"/><circle cx="510" cy="135" r="25"/></g></svg>
-        <span class="stamp">LOCAL DELIVERY / SORSOGON</span>
-        <div class="booking-float"><div class="float-top"><b>Delivery overview</b><span class="live">● SAMPLE ROUTE</span></div><div class="mini-route"><div class="route-dots"><i></i><span></span><i></i></div><div class="route-copy"><small>Pickup point</small><b>Customer's pickup address</b><small>Delivery destination</small><b>Recipient's drop-off address</b></div></div><div class="float-bottom"><small>Request status</small><b>Ready to book ↗</b></div></div>
-        <span class="map-label">Illustrative route preview · not live tracking</span>
+      <figure style="margin:0" data-enter>
+        <div class="hero-visual">
+          <svg class="hero-route" viewBox="0 0 500 480" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs><mask id="routeMask" maskUnits="userSpaceOnUse" x="0" y="0" width="500" height="480"><path id="routeReveal" d="M90 175C150 165 140 90 225 90S320 165 410 65" fill="none" stroke="#fff" stroke-width="12"/></mask></defs>
+            <path d="M90 175C150 165 140 90 225 90S320 165 410 65" fill="none" stroke="#c9571f" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 10" mask="url(#routeMask)"/>
+            <circle cx="90" cy="175" r="10" fill="#fff" stroke="#174b3a" stroke-width="5"/>
+            <rect x="400" y="55" width="20" height="20" rx="4" fill="#c9571f"/>
+          </svg>
+          <div class="slip">
+            <div class="slip-head">Delivery request <span>Sample</span></div>
+            <ol class="route-list"><li><span>Pickup</span><strong>Customer's pickup address</strong></li><li><span>Drop-off</span><strong>Recipient's address</strong></li></ol>
+            <div class="slip-foot"><span>Status</span><strong>Ready to book</strong></div>
+          </div>
+        </div>
+        <figcaption class="caption">Illustrative route, not live tracking</figcaption>
+      </figure>
+      <ul class="hero-points">
+        <li><strong>Built around bookings</strong>Not just an online brochure</li>
+        <li><strong>Designed for mobile</strong>Easy to use on the go</li>
+        <li><strong>Made to grow</strong>Expandable business tools</li>
+      </ul>
+    </section>
+
+    <section class="section" id="opportunity" data-reveal>
+      <div class="section-head"><h2>Make the service easier to understand and use</h2><p>A customer should not have to search through old posts or wait for a reply just to learn how to book. The website can make essential information and the next action clear from the first visit.</p></div>
+      <div class="triple">
+        <article><h3>Explain the service clearly</h3><p>Show delivery options, service coverage, operating information and ways to contact the team.</p></article>
+        <article><h3>Collect complete requests</h3><p>Guide customers through pickup, drop-off, schedule, parcel details and contact information.</p></article>
+        <article><h3>Keep customers informed</h3><p>Provide booking references, status updates and a clear way to reach support when needed.</p></article>
       </div>
     </section>
 
-    <section class="section reveal" id="opportunity">
-      <div class="section-head"><div><div class="section-index">01 / THE OPPORTUNITY</div><h2>Make the service easier<br>to understand and use.</h2></div><p class="section-lead">A customer should not have to search through old posts or wait for a reply just to learn how to book. The website can make essential information and the next action clear from the first visit.</p></div>
-      <div class="case-strip"><article class="case"><div class="n">01 — DISCOVER</div><h3>Explain the service clearly</h3><p>Show delivery options, service coverage, operating information and ways to contact the team.</p></article><article class="case"><div class="n">02 — BOOK</div><h3>Collect complete requests</h3><p>Guide customers through pickup, drop-off, schedule, parcel details and contact information.</p></article><article class="case"><div class="n">03 — FOLLOW THROUGH</div><h3>Keep customers informed</h3><p>Provide booking references, status updates and a clear way to reach support when needed.</p></article></div>
-    </section>
-
-    <section class="section reveal" id="booking">
-      <div class="section-head"><div><div class="section-index">02 / INTERACTIVE CONCEPT</div><h2>A booking calendar that<br>shows availability at a glance.</h2></div><p class="section-lead">Customers choose a preferred date and available time before submitting their delivery request. The business can manage capacity and avoid overlapping bookings.</p></div>
-      <div class="demo-layout">
-        <aside class="demo-note"><div><div class="section-index">BOOKING EXPERIENCE / SAMPLE</div><h3>Less back-and-forth. More complete requests.</h3><p>The calendar below is an interactive design sample. It starts with one time slot already booked to demonstrate how unavailable times are displayed.</p></div><div class="note-bottom">DEMO DATA ONLY · AVAILABILITY, SLOT LENGTH AND BOOKING RULES WILL BE CONFIGURED WITH THE BUSINESS.</div></aside>
-        <div class="calendar-card">
-          <div class="cal-top"><div><h3 id="monthTitle">December 2026</h3><small>SELECT A PREFERRED DELIVERY DATE</small></div><div class="cal-nav"><button type="button" id="prevMonth" aria-label="Previous month">‹</button><button type="button" id="nextMonth" aria-label="Next month">›</button></div></div>
-          <div class="cal-grid" id="calendar"><div class="day-name">SUN</div><div class="day-name">MON</div><div class="day-name">TUE</div><div class="day-name">WED</div><div class="day-name">THU</div><div class="day-name">FRI</div><div class="day-name">SAT</div></div>
-          <div class="calendar-bottom"><div class="slot-heading"><b>Available time slots</b><span id="selectedDateLabel">Friday, Dec 18</span></div><div class="slots" id="slots"><button class="slot available" type="button">9:00 AM</button><button class="slot booked" type="button" disabled>10:30 AM</button><button class="slot available" type="button">1:00 PM</button><button class="slot available" type="button">2:30 PM</button><button class="slot available" type="button">4:00 PM</button><button class="slot available" type="button">5:30 PM</button></div><div class="booking-state"><div><small>Your preferred schedule</small><strong id="bookingSelection">Dec 18, 2026 · 9:00 AM</strong></div><span class="state-pill" id="bookingState">SAMPLE SELECTION</span></div><p class="cal-footnote">The 10:30 AM slot on December 18 is pre-marked as booked. Selecting a different date or available time updates this sample. No real booking is created.</p></div>
+    <section class="section" id="booking" data-reveal>
+      <div class="section-head"><h2>A booking calendar that shows availability at a glance</h2><p>Customers choose a preferred date and available time before submitting their delivery request. The business can manage capacity and avoid overlapping bookings.</p></div>
+      <div class="booking">
+        <aside class="booking-note">
+          <div><h3>Less back-and-forth, more complete requests</h3><p>This is an interactive design sample. Some time slots are already marked as booked to show how unavailable times appear.</p></div>
+          <p class="fine">Demo data only. Availability, slot length and booking rules will be set up with the business.</p>
+        </aside>
+        <div class="card">
+          <div class="cal-top">
+            <div><h3 id="monthTitle" aria-live="polite">Calendar</h3><p>Select a preferred delivery date</p></div>
+            <div class="cal-nav"><button type="button" id="prevMonth" aria-label="Previous month">&lsaquo;</button><button type="button" id="nextMonth" aria-label="Next month">&rsaquo;</button></div>
+          </div>
+          <div class="cal-grid" id="calendar"></div>
+          <div class="slot-head"><h3>Time slots</h3><span id="selectedDateLabel"></span></div>
+          <div class="slots" id="slots"></div>
+          <div class="selection" role="status"><span>Your preferred schedule (sample)</span><strong id="bookingSelection">Choose a date and time</strong></div>
+          <noscript><p class="caption">Enable JavaScript to try the calendar sample.</p></noscript>
         </div>
       </div>
     </section>
 
-    <section class="section reveal" id="features">
-      <div class="feature-heading"><div class="section-index">03 / PROPOSED WEBSITE FEATURES</div><h2>Tools that support the whole<br>delivery process.</h2></div>
-      <div class="feature-grid">
-        <article class="feature"><div class="feature-top"><span class="feature-no">01</span><svg class="feature-icon" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="17" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M16 2v4M8 2v4M3 9h18m-13 4h3m-3 4h7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div><h3>Online delivery booking</h3><p>Structured pickup and drop-off forms, preferred schedules, parcel information and booking references.</p><span class="priority">CORE FEATURE</span></article>
-        <article class="feature"><div class="feature-top"><span class="feature-no">02</span><svg class="feature-icon" viewBox="0 0 24 24" fill="none"><rect x="2.5" y="5" width="19" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M3 10h18m-14 5h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div><h3>Online payment options</h3><p>Payment collection through a suitable gateway, with payment status, reference details and receipts.</p><span class="priority">CORE FEATURE · GATEWAY REQUIRED</span></article>
-        <article class="feature"><div class="feature-top"><span class="feature-no">03</span><svg class="feature-icon" viewBox="0 0 24 24" fill="none"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg></div><h3>Map-based addresses</h3><p>Map-assisted pickup and drop-off selection, service-area guidance and clearer location details.</p><span class="priority">CORE FEATURE</span></article>
-        <article class="feature"><div class="feature-top"><span class="feature-no">04</span><svg class="feature-icon" viewBox="0 0 24 24" fill="none"><path d="M4 5h16v14H4zM8 9h8m-8 4h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="m16 16 2 2 4-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Booking management</h3><p>Admin dashboard to review, confirm, reschedule, assign and manage incoming delivery requests.</p><span class="priority">CORE FEATURE</span></article>
-        <article class="feature"><div class="feature-top"><span class="feature-no">05</span><svg class="feature-icon" viewBox="0 0 24 24" fill="none"><path d="M4 18V6m0 12h16M7 15l4-4 3 2 5-6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Delivery status tracking</h3><p>Customer-facing status updates such as pending, confirmed, picked up, in transit and delivered.</p><span class="priority">CORE FEATURE</span></article>
-        <article class="feature"><div class="feature-top"><span class="feature-no">06</span><svg class="feature-icon" viewBox="0 0 24 24" fill="none"><path d="M4 5h16v12H8l-4 3V5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 9h8m-8 4h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div><h3>Customer notifications</h3><p>Email or SMS updates for booking confirmation, payment, schedule changes and delivery completion.</p><span class="priority">OPTIONAL INTEGRATION</span></article>
-        <article class="feature"><div class="feature-top"><span class="feature-no">07</span><svg class="feature-icon" viewBox="0 0 24 24" fill="none"><path d="M4 20V8l8-5 8 5v12H4Z" stroke="currentColor" stroke-width="1.6"/><path d="M9 20v-6h6v6M8 9h.01M16 9h.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div><h3>Service and rate pages</h3><p>Explain delivery types, service coverage, pricing rules, parcel limits and frequently asked questions.</p><span class="priority">CORE FEATURE</span></article>
-        <article class="feature"><div class="feature-top"><span class="feature-no">08</span><svg class="feature-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19V5m0 14h16M8 15v-4m4 4V7m4 8v-6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></div><h3>Reports and analytics</h3><p>View booking volume, delivery status, payment summaries, popular service areas and activity trends.</p><span class="priority">ADMIN TOOL</span></article>
-        <article class="feature"><div class="feature-top"><span class="feature-no">09</span><svg class="feature-icon" viewBox="0 0 24 24" fill="none"><path d="M12 3 4 6v5c0 5 3.5 8 8 10 4.5-2 8-5 8-10V6l-8-3Z" stroke="currentColor" stroke-width="1.6"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Accounts and data security</h3><p>Role-based staff access, protected customer information, secure sessions and activity records.</p><span class="priority">FOUNDATION</span></article>
+    <section class="section" id="features" data-reveal>
+      <div class="section-head"><h2>Tools that support the whole delivery process</h2><p>These are core features unless marked otherwise.</p></div>
+      <div class="feature-group"><h3>For customers</h3>
+        <ul class="features">
+          <li><img src="assets/icons/calendar-days.svg" alt="" width="24" height="24"><div><h3>Online delivery booking</h3><p>Structured pickup and drop-off forms, preferred schedules, parcel information and booking references</p></div></li>
+          <li><img src="assets/icons/credit-card.svg" alt="" width="24" height="24"><div><h3>Online payment options</h3><p>Payment collection through a suitable gateway, with payment status, reference details and receipts</p><span class="note">Requires a payment gateway</span></div></li>
+          <li><img src="assets/icons/map-pin.svg" alt="" width="24" height="24"><div><h3>Map-based addresses</h3><p>Map-assisted pickup and drop-off selection, service-area guidance and clearer location details</p></div></li>
+          <li><img src="assets/icons/route.svg" alt="" width="24" height="24"><div><h3>Delivery status tracking</h3><p>Status updates such as pending, confirmed, picked up, in transit and delivered</p></div></li>
+          <li><img src="assets/icons/message-square.svg" alt="" width="24" height="24"><div><h3>Customer notifications</h3><p>Email or SMS updates for booking confirmation, payment, schedule changes and delivery completion</p><span class="note">Optional integration</span></div></li>
+          <li><img src="assets/icons/tags.svg" alt="" width="24" height="24"><div><h3>Service and rate pages</h3><p>Delivery types, service coverage, pricing rules, parcel limits and frequently asked questions</p></div></li>
+        </ul>
+      </div>
+      <div class="feature-group"><h3>For your team</h3>
+        <ul class="features">
+          <li><img src="assets/icons/clipboard-check.svg" alt="" width="24" height="24"><div><h3>Booking management</h3><p>A dashboard to review, confirm, reschedule, assign and manage incoming delivery requests</p></div></li>
+          <li><img src="assets/icons/chart-column.svg" alt="" width="24" height="24"><div><h3>Reports and analytics</h3><p>Booking volume, delivery status, payment summaries, popular service areas and activity trends</p><span class="note">Admin only</span></div></li>
+          <li><img src="assets/icons/shield-check.svg" alt="" width="24" height="24"><div><h3>Accounts and data security</h3><p>Role-based staff access, protected customer information, secure sessions and activity records</p></div></li>
+        </ul>
       </div>
     </section>
 
-    <section class="section reveal">
-      <div class="section-head"><div><div class="section-index">04 / CUSTOMER JOURNEY</div><h2>A simple path from request<br>to successful delivery.</h2></div><p class="section-lead">The experience should feel straightforward for customers and give staff the information they need to coordinate each delivery.</p></div>
-      <div class="journey-panel"><div><h3>One connected workflow.</h3><p>Customers submit a request online. Staff review and confirm it, then update the delivery status as the job progresses.</p></div><div class="steps"><div class="step"><span class="step-n">01</span><div><b>Enter delivery details</b><p>Customer provides contact, pickup, destination and parcel information.</p></div></div><div class="step"><span class="step-n">02</span><div><b>Select a schedule</b><p>Customer chooses an available date and preferred time slot.</p></div></div><div class="step"><span class="step-n">03</span><div><b>Confirm and pay</b><p>Staff confirms the request and customer completes the agreed payment method.</p></div></div><div class="step"><span class="step-n">04</span><div><b>Track the delivery</b><p>Customer checks progress using a booking reference and receives updates.</p></div></div></div></div>
+    <section class="section" id="journey" data-reveal>
+      <div class="section-head"><h2>A simple path from request to successful delivery</h2><p>The experience should feel straightforward for customers and give staff the information they need to coordinate each delivery.</p></div>
+      <ol class="steps">
+        <li><h3>Enter delivery details</h3><p>Customer provides contact, pickup, destination and parcel information.</p></li>
+        <li><h3>Select a schedule</h3><p>Customer chooses an available date and preferred time slot.</p></li>
+        <li><h3>Confirm and pay</h3><p>Staff confirms the request and the customer completes the agreed payment method.</p></li>
+        <li><h3>Track the delivery</h3><p>Customer checks progress using a booking reference and receives updates.</p></li>
+      </ol>
+      <p class="workflow">One connected workflow: customers submit a request online, staff review and confirm it, then update the delivery status as the job progresses.</p>
     </section>
 
-    <section class="section reveal">
-      <div class="section-head"><div><div class="section-index">05 / CONNECTED SERVICES</div><h2>Useful location and payment<br>experiences, built responsibly.</h2></div><p class="section-lead">The final integrations will be selected with the business based on its actual workflow, provider availability, fees and account requirements.</p></div>
-      <div class="map-payment">
-        <article class="map-card"><h3>Map-assisted delivery locations</h3><p>Help customers identify pickup and drop-off points more accurately, and help staff review the route details.</p><div class="map-visual"><svg viewBox="0 0 520 220" preserveAspectRatio="xMidYMid slice" aria-label="Illustrative map with a pickup and drop-off route"><rect width="520" height="220" fill="#e8eee6"/><g fill="none" stroke="#c5d2c5" stroke-width="2"><path d="M-20 40 110 80 220 35 330 90 550 35M-20 120 110 145 220 115 350 165 540 120M-20 205 100 175 230 210 380 180 540 215M60 -10 95 70 80 150 120 240M210 -10 235 80 220 160 260 240M390 -10 360 75 395 150 375 240"/><path d="M0 100h520M0 190h520" stroke-dasharray="5 7" opacity=".6"/></g><path d="M110 155 C160 150 170 65 255 85 S350 160 420 65" fill="none" stroke="#e87542" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 6"/><g><circle cx="110" cy="155" r="8" fill="#174b3a" stroke="#fff" stroke-width="4"/><circle cx="420" cy="65" r="8" fill="#e87542" stroke="#fff" stroke-width="4"/></g><g font-family="DM Mono" font-size="9" fill="#53685a"><text x="78" y="179">PICKUP</text><text x="390" y="45">DROP-OFF</text><text x="235" y="195">ILLUSTRATIVE ROUTE</text></g></svg></div><div class="map-caption"><span>Pickup and destination pins</span><span>Map provider to be selected</span></div></article>
-        <article class="pay-card"><h3>Flexible payment experience</h3><p>Offer convenient payment choices and make it clear whether a request is unpaid, paid or awaiting verification.</p><div class="payment-ui"><div class="pay-row"><span>Booking reference</span><b>SDPH-XXXX</b></div><div class="pay-row"><span>Delivery fee</span><b>To be calculated</b></div><div class="pay-row"><span>Payment status</span><b style="color:#a66a32">Awaiting payment</b></div><div class="pay-brands"><span>GCash*</span><span>Maya*</span><span>Card*</span><span>Cash option*</span></div></div><p class="secure-note">*Payment methods depend on the chosen payment provider and the business's merchant account. No payment is processed in this proposal demo. Cash-on-delivery or cash collection can be included if it fits the operating policy.</p></article>
+    <section class="section" id="services" data-reveal>
+      <div class="section-head"><h2>Location and payment tools, built responsibly</h2><p>The final integrations will be selected with the business based on its workflow, provider availability, fees and account requirements.</p></div>
+      <div class="two-up">
+        <article class="card">
+          <h3>Map-assisted delivery locations</h3>
+          <p>Help customers mark pickup and drop-off points more accurately, and help staff review the route details.</p>
+          <img class="route-map" src="assets/images/route-map.svg" alt="Illustrative map with a route from pickup to drop-off" width="520" height="220">
+          <p class="caption">Illustrative route. Map provider to be selected.</p>
+        </article>
+        <article class="card">
+          <h3>Flexible payment experience</h3>
+          <p>Offer convenient payment choices and make it clear whether a request is unpaid, paid or awaiting verification.</p>
+          <dl class="receipt">
+            <div><dt>Booking reference</dt><dd>SDPH-XXXX</dd></div>
+            <div><dt>Delivery fee</dt><dd>To be calculated</dd></div>
+            <div><dt>Payment status</dt><dd class="pending">Awaiting payment</dd></div>
+            <ul class="methods"><li>GCash*</li><li>Maya*</li><li>Card*</li><li>Cash option*</li></ul>
+          </dl>
+          <p class="caption">*Payment methods depend on the chosen payment provider and the business's merchant account. No payment is processed in this demo. Cash on delivery can be included if it fits the operating policy.</p>
+        </article>
       </div>
     </section>
 
-    <section class="section reveal" id="scope">
-      <div class="section-head"><div><div class="section-index">06 / PROJECT SCOPE</div><h2>A complete website, not<br>just a visual redesign.</h2></div><p class="section-lead">The proposed project covers the customer-facing website and the operational tools required to manage requests. The exact scope will be finalized after a discovery discussion.</p></div>
-      <div class="scope"><article class="scope-box"><h3>Proposed development scope</h3><ul><li>Responsive website for desktop, tablet and mobile</li><li>Service pages, delivery coverage, rates and FAQs</li><li>Online booking form and availability calendar</li><li>Admin dashboard for bookings and status management</li><li>Map-assisted pickup and drop-off details</li><li>Payment gateway integration, subject to provider approval</li><li>Booking references, notifications and tracking page</li><li>Basic analytics, security, testing and deployment</li></ul></article><article class="scope-box alt"><h3>Details to confirm together</h3><ul><li>Current delivery services and operating areas</li><li>How rates are calculated and when quotes are confirmed</li><li>Booking capacity, operating hours and blackout dates</li><li>Who receives and assigns incoming delivery requests</li><li>Preferred payment methods and merchant account readiness</li><li>Whether customers need accounts or guest booking</li><li>Map, SMS, email and payment provider costs</li><li>Hosting, domain ownership, maintenance and support</li></ul></article></div>
+    <section class="section" id="scope" data-reveal>
+      <div class="section-head"><h2>A complete website, not just a visual redesign</h2><p>The project covers the customer-facing website and the tools required to manage requests. The exact scope will be finalized after a discovery discussion.</p></div>
+      <div class="two-up scope">
+        <article class="card"><h3>Proposed development scope</h3>
+          <ul>
+            <li>Responsive website for desktop, tablet and mobile</li>
+            <li>Service pages, delivery coverage, rates and FAQs</li>
+            <li>Online booking form and availability calendar</li>
+            <li>Admin dashboard for bookings and status management</li>
+            <li>Map-assisted pickup and drop-off details</li>
+            <li>Payment gateway integration, subject to provider approval</li>
+            <li>Booking references, notifications and tracking page</li>
+            <li>Basic analytics, security, testing and deployment</li>
+          </ul>
+        </article>
+        <article class="card open"><h3>Details to confirm together</h3>
+          <ul>
+            <li>Current delivery services and operating areas</li>
+            <li>How rates are calculated and when quotes are confirmed</li>
+            <li>Booking capacity, operating hours and blackout dates</li>
+            <li>Who receives and assigns incoming delivery requests</li>
+            <li>Preferred payment methods and merchant account readiness</li>
+            <li>Whether customers need accounts or guest booking</li>
+            <li>Map, SMS, email and payment provider costs</li>
+            <li>Hosting, domain ownership, maintenance and support</li>
+          </ul>
+        </article>
+      </div>
     </section>
 
-    <section class="next-panel reveal"><div><div class="section-index">NEXT STEP / DISCOVERY</div><h2>Let's shape this around how your delivery service actually works.</h2><p>A short discussion will help confirm your booking process, delivery coverage, pricing rules and preferred payment methods. From there, I can prepare the final scope, project timeline and development quotation.</p></div><a class="btn" href="mailto:jobelgolde43@gmail.com?subject=Sorsogon%20Delivery%20PH%20Website%20Proposal%20-%20Discussion&body=Hello%20Jobel%2C%0A%0AI%20would%20like%20to%20discuss%20the%20website%20proposal%20for%20Sorsogon%20Delivery%20PH.%0A%0AThank%20you.">Discuss the project <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></section>
+    <section class="next" data-reveal>
+      <div><h2>Let's shape this around how your delivery service works</h2><p>A short discussion will help confirm your booking process, delivery coverage, pricing rules and preferred payment methods. From there, I can prepare the final scope, project timeline and development quotation.</p></div>
+      <a class="btn" href="mailto:jobelgolde43@gmail.com?subject=Sorsogon%20Delivery%20PH%20Website%20Proposal%20-%20Discussion&amp;body=Hello%20Jobel%2C%0A%0AI%20would%20like%20to%20discuss%20the%20website%20proposal%20for%20Sorsogon%20Delivery%20PH.%0A%0AThank%20you.">Discuss the project</a>
+    </section>
   </main>
-  <footer class="footer"><div class="footer-left"><small>Prepared and proposed by</small><strong>Jobel V. Golde</strong><p>Web Programmer · Website concept and development proposal</p></div><div class="footer-links"><a href="mailto:jobelgolde43@gmail.com?subject=Sorsogon%20Delivery%20PH%20Website%20Proposal">jobelgolde43@gmail.com</a><a href="https://www.facebook.com/jobelGolde" target="_blank" rel="noopener noreferrer">Facebook profile ↗</a></div></footer>
-  <p class="fineprint">This document presents a proposed website concept and possible feature set for Sorsogon Delivery PH. The calendar, route graphics and payment panel are illustrative interface samples only; they do not connect to live booking, mapping, tracking or payment services. Final functionality, costs and schedule depend on requirements confirmed with the business.</p>
+
+  <footer class="footer">
+    <p>Prepared and proposed by<strong>Jobel V. Golde</strong>Web programmer, website concept and development proposal</p>
+    <div class="footer-links"><a href="mailto:jobelgolde43@gmail.com?subject=Sorsogon%20Delivery%20PH%20Website%20Proposal">jobelgolde43@gmail.com</a><a href="https://www.facebook.com/jobelGolde" target="_blank" rel="noopener noreferrer">Facebook profile</a></div>
+  </footer>
+  <p class="fineprint">This document presents a proposed website concept and possible feature set for Sorsogon Delivery PH. The calendar, route graphics and payment panel are illustrative interface samples only and do not connect to live booking, mapping, tracking or payment services. Final functionality, costs and schedule depend on requirements confirmed with the business.</p>
 </div>
-<div class="toast" id="toast" role="status" aria-live="polite">Date and time updated</div>
-<script>
-  // Print / PDF actions
-  const printProposal=()=>window.print();
-  document.getElementById('printBtn').addEventListener('click',printProposal);
-  document.getElementById('printHero').addEventListener('click',printProposal);
-
-  // Interactive availability calendar. The booked slot is deliberately seeded for the concept demo.
-  const monthTitle=document.getElementById('monthTitle');
-  const calendar=document.getElementById('calendar');
-  const slotsEl=document.getElementById('slots');
-  const selectedDateLabel=document.getElementById('selectedDateLabel');
-  const bookingSelection=document.getElementById('bookingSelection');
-  const bookingState=document.getElementById('bookingState');
-  const toast=document.getElementById('toast');
-  let viewYear=2026,viewMonth=11,selectedDay=18,selectedTime='9:00 AM';
-  const bookedSlots={'2026-12-18':['10:30 AM'],'2026-12-21':['1:00 PM'],'2026-12-23':['9:00 AM','2:30 PM']};
-  const timeSlots=['9:00 AM','10:30 AM','1:00 PM','2:30 PM','4:00 PM','5:30 PM'];
-  const pad=n=>String(n).padStart(2,'0');
-  const dateKey=(y,m,d)=>`${y}-${pad(m+1)}-${pad(d)}`;
-  const formatDate=(y,m,d)=>new Date(y,m,d).toLocaleDateString('en-US',{weekday:'long',month:'short',day:'numeric'});
-  function renderCalendar(){
-    const first=new Date(viewYear,viewMonth,1).getDay();
-    const days=new Date(viewYear,viewMonth+1,0).getDate();
-    monthTitle.textContent=new Date(viewYear,viewMonth,1).toLocaleDateString('en-US',{month:'long',year:'numeric'});
-    calendar.innerHTML=['SUN','MON','TUE','WED','THU','FRI','SAT'].map(d=>`<div class="day-name">${d}</div>`).join('');
-    for(let i=0;i<first;i++){const blank=document.createElement('span');calendar.appendChild(blank)}
-    for(let d=1;d<=days;d++){
-      const key=dateKey(viewYear,viewMonth,d);const btn=document.createElement('button');btn.type='button';btn.className='day';btn.textContent=d;
-      const isPast=new Date(viewYear,viewMonth,d)<new Date(2026,11,17);
-      if(isPast)btn.disabled=true;
-      if(bookedSlots[key])btn.classList.add('booked-day');
-      if(viewYear===2026&&viewMonth===11&&d===selectedDay)btn.classList.add('selected');
-      btn.setAttribute('aria-label',formatDate(viewYear,viewMonth,d));
-      btn.addEventListener('click',()=>{selectedDay=d;selectedTime=null;renderCalendar();renderSlots();});
-      calendar.appendChild(btn);
-    }
-  }
-  function renderSlots(){
-    const key=dateKey(viewYear,viewMonth,selectedDay);const booked=bookedSlots[key]||[];
-    selectedDateLabel.textContent=formatDate(viewYear,viewMonth,selectedDay);
-    slotsEl.innerHTML='';
-    timeSlots.forEach(time=>{
-      const btn=document.createElement('button');btn.type='button';btn.className='slot';btn.textContent=time;
-      if(booked.includes(time)){btn.classList.add('booked');btn.disabled=true;btn.setAttribute('aria-label',time+' booked');}
-      else{btn.classList.add('available');if(selectedTime===time)btn.classList.add('active');btn.addEventListener('click',()=>{selectedTime=time;renderSlots();updateSelection();});}
-      slotsEl.appendChild(btn);
-    });
-    updateSelection();
-  }
-  function updateSelection(){
-    bookingSelection.textContent=`${new Date(viewYear,viewMonth,selectedDay).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})} · ${selectedTime||'Choose a time'}`;
-    bookingState.textContent=selectedTime?'SAMPLE SELECTION':'TIME NOT SELECTED';
-    bookingState.style.color=selectedTime?'#9b5b3b':'#6d786f';
-  }
-  document.getElementById('prevMonth').addEventListener('click',()=>{if(viewYear===2026&&viewMonth===11)return;viewMonth--;if(viewMonth<0){viewMonth=11;viewYear--}selectedDay=1;selectedTime=null;renderCalendar();renderSlots();});
-  document.getElementById('nextMonth').addEventListener('click',()=>{viewMonth++;if(viewMonth>11){viewMonth=0;viewYear++}selectedDay=1;selectedTime=null;renderCalendar();renderSlots();});
-  renderCalendar();renderSlots();
-
-  // Subtle scroll reveal, with reduced-motion support.
-  const revealItems=document.querySelectorAll('.reveal');
-  if('IntersectionObserver' in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
-    const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
-    revealItems.forEach(el=>observer.observe(el));
-  }else{revealItems.forEach(el=>el.classList.add('visible'))}
-</script>
 </body>
 </html>
